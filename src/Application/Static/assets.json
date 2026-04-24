@@ -1,0 +1,7 @@
+{
+    "$schema": "semitexa://asset-manifest/v2",
+    "module": "skins-base",
+    "include": {
+        "css": ["skins/**/*.css"]
+    }
+}
